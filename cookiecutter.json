@@ -1,8 +1,8 @@
 {
-  "project_name": "My Geoscience Project",
+  "project_name": "My Data Project",
   "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_') }}",
-  "author": "Andy McDonald",
+  "author": "Johannes Galåen",
   "description": "A short description of the project",
-  "python_version": "3.11",
+  "python_version": "3.12",
   "profile": ["full", "quick"]
 }

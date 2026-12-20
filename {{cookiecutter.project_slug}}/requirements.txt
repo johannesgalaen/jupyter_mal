@@ -1,5 +1,9 @@
-jupyter
-notebook
+jupyterlab
+ipykernel
 pandas
 numpy
 matplotlib
+seaborn
+scikit-learn
+scipy
+openpyxl

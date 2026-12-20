@@ -4,7 +4,7 @@ PROJECT_ROOT = Path(__file__).parent.parent
 LOCAL_RAW    = PROJECT_ROOT / "data" / "raw"
 PROCESSED    = PROJECT_ROOT / "data" / "processed"
 FIGURES      = PROJECT_ROOT / "outputs" / "figures"
-CENTRAL_DATA = Path.home() / "geoscience_data"
+CENTRAL_DATA = Path.home() / "data"
 
 
 def find_data(filename: str) -> Path:
